@@ -521,7 +521,7 @@ class ParallelRunner:
         T, bs, n_adv, feat_dim = obs_all.shape
         x = obs_all.reshape(T * bs * n_adv, feat_dim)    
         y = value_all.reshape(T * bs * n_adv, 1)         
-
+        return x, y
 
     def train_stealth_mlp(self):
 
